@@ -10,7 +10,7 @@ import {
 import { Bar } from 'react-chartjs-2'
 
 import Header from '../../components/Header'
-import SidebarAdmin from '../../components/SidebarAdmin'
+import SidebarAdmin from '../../components/sidebarAdmin'
 
 import {
   useEffect,
